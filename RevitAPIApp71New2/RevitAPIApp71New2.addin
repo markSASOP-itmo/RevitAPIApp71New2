@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type ="Command">
+		<Assembly>C:\Program Files\RevitAPITraining\RevitAPIApp71New2.dll</Assembly>
+		<AddInId>93176A7D-FBE2-41A0-A3AD-8B5B45CEC9C8</AddInId>
+		<FullClassName>RevitAPIApp71.Main</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<Text>Создать листы (</Text>
+		<VisibilityMode>AlwaysVisible</VisibilityMode>
+	</AddIn>
+</RevitAddIns>
